@@ -2,7 +2,7 @@
 
 Firmware update files for RSX611 (wearable shoes) and RSX621 (AI power panel). Boards read `version.json` and download the `.bin` it points to when the version is higher than their own.
 
-- `rsx611/` : `version.json` and the RSX611 `.bin`
+- `rsx611/` : `version.json` and the RSX611 `.bin` (named RSX611v<version>.bin)
 - `rsx621/` : `version.json` and the RSX621 `.bin`
 
 Rules
