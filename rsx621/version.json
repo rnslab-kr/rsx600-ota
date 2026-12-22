@@ -1,4 +1,4 @@
 {
-  "version": "0.0",
-  "firmware": "https://raw.githubusercontent.com/rnslab-kr/rsx600-ota/main/rsx621/project2.bin"
+  "version": "0.3",
+  "firmware": "https://raw.githubusercontent.com/rnslab-kr/rsx600-ota/main/rsx621/RSX621v0.3.bin"
 }
